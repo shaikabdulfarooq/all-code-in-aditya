@@ -1,0 +1,7 @@
+text = input("Enter Text:")
+
+print("Upper:", text.upper())
+print("Lower:", text.lower())
+print("Title:", text.title())
+print("Lenght:", len(text))
+
